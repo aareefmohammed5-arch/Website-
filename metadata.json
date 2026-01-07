@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Sakura Studio AI",
+  "description": "A comprehensive anime creation suite powered by Gemini. Generate characters, scripts, voices, and animated scenes with world-class AI models.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
